@@ -1,2 +1,7 @@
 node_modules
 config.bat
+
+# --- security hardening: keep secrets and editor auto-run files out of git ---
+!.env.example
+!.env.sample
+*.env.bak
